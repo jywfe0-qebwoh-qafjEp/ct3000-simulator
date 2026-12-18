@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this simulator, please cite it."
+title: "CT-3000 Trainer Simulator: 3D interactive lab for ASK/PSK/FSK experiments"
+authors:
+  - family-names: "Al-Saadi"
+    given-names: "Ahmed Ali Mohsen Hassouni"
+    affiliation: "Uruk University, College of Engineering, Electronics and Communications Engineering"
+date-released: 2026-12-18
+license: MIT
