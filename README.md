@@ -24,7 +24,7 @@
 - Arabic RTL interface, works on phones.
 
 ## Limitations · حدود
-Behavioural models; FSK 1200/2400 Hz, RF 100 kHz and +5 V-only supply are assumptions not yet checked against the real trainer. See [NOTICE.md](NOTICE.md).
+Behavioural models. The author reports a successful test against the real trainer; measurement records are not included. See [NOTICE.md](NOTICE.md).
 
 ## Roadmap · التطوير
 1. Calibrate against lab measurements. 2. Real photos for A/PSKM and Demodulator and the remaining modules. 3. Save student results (errors, time) for grading. 4. QPSK, QAM, AM, FM, PCM. 5. Add other trainers (contributions welcome).
