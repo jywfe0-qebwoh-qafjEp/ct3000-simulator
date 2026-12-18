@@ -28,7 +28,7 @@ The full version (all four experiments) is licensed per institution/department.
 | 1 licence · ترخيص واحد | **100 USD** |
 | 2 licences · ترخيصان | **175 USD** |
 
-To order, open an Issue in this repository or contact the author through his GitHub profile. · للطلب افتح Issue في هذا المستودع أو راسل المؤلف عبر حسابه.
+To order, email 12manmen112@gmail.com. Payment: Mastercard transfer, ZainCash or PayPal. · للطلب راسل 12manmen112@gmail.com. الدفع: تحويل ماستر كارت أو زين كاش أو PayPal.
 
 ## Status · الحالة
 Tested by automated runs of all four experiments. Not yet compared with measurements from the physical device (FSK 1200/2400 Hz and RF 100 kHz are assumptions). Unofficial educational model.
