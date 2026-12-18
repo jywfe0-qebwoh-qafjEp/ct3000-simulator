@@ -38,6 +38,6 @@ Ahmed Ali Mohsen Hassouni Al-Saadi — Electronics and Communications Engineerin
 
 <p><img src="assets/logo-small.png" width="320" alt="Author logo"></p>
 
-Code: MIT. Logos: all rights reserved. See `LICENSE` and `NOTICE.md`.
+Free to use and redistribute unmodified; no modification, no resale (see `LICENSE`). Logos: all rights reserved. · مجاني للاستعمال وإعادة التوزيع دون تعديل، ولا يجوز التعديل أو البيع (راجع `LICENSE`).
 
 Contact · للتواصل: 12manmen112@gmail.com

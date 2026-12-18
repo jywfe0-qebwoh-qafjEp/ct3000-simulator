@@ -1,8 +1,8 @@
 # Notice / إشعار
 
-**Authorship.** The simulator code, the wiring/checking logic, the oscilloscope and spectrum-analyzer models and the documentation were created by Ahmed Ali Mohsen Hassouni Al-Saadi, Electronics and Communications Engineering, College of Engineering, Uruk University (2026). Licensed under MIT (see `LICENSE`).
+**Authorship.** The simulator code, the wiring/checking logic, the oscilloscope and spectrum-analyzer models and the documentation were created by Ahmed Ali Mohsen Hassouni Al-Saadi, Electronics and Communications Engineering, College of Engineering, Uruk University (2026). Free to use, no modification (see `LICENSE`).
 
-**Logos.** Files in `assets/` (`emblem*.png`, `logo*.png`) are the author's own marks. All rights reserved; they are not covered by the MIT license. Do not reuse them in forks without permission.
+**Logos.** Files in `assets/` (`emblem*.png`, `logo*.png`) are the author's own marks. All rights reserved; they are not covered by the licence. Do not reuse them in forks without permission.
 
 **Rights.** The author states that the idea and the work are his own and that the university holds no rights over this project, and that the manufacturer's permission to use the trainer photographs was obtained by the author.
 
@@ -12,11 +12,11 @@
 
 ---
 
-**المؤلف.** كود المحاكي ومنطق التوصيل والتحقق ونماذج الأوسلسكوب ومحلل الطيف والتوثيق من إعداد أحمد علي محسن حسوني الساعدي، هندسة الإلكترونيك والاتصالات، كلية الهندسة، جامعة أوروك (2026). الترخيص MIT.
+**المؤلف.** كود المحاكي ومنطق التوصيل والتحقق ونماذج الأوسلسكوب ومحلل الطيف والتوثيق من إعداد أحمد علي محسن حسوني الساعدي، هندسة الإلكترونيك والاتصالات، كلية الهندسة، جامعة أوروك (2026). الالترخيص.
 
 **الحقوق.** يقرّ المؤلف بأن الفكرة والعمل له وأن الجامعة لا تملك حقوقاً على المشروع، وأنه حصل على إذن الشركة المصنعة لاستعمال صور المدرب.
 
-**الشعارات.** ملفات المجلد `assets/` شعارات خاصة بالمؤلف وجميع الحقوق محفوظة، وليست ضمن ترخيص MIT.
+**الشعارات.** ملفات المجلد `assets/` شعارات خاصة بالمؤلف وجميع الحقوق محفوظة، وليست ضمن الترخيص.
 
 **المدرب.** CT-3000 منتج لشركته المصنعة. هذا المشروع تعليمي غير رسمي ولا يرتبط بالشركة، وأُزيل شعار الشركة واسمها من صورة اللوحة المنشورة. صور اللوحة والقطع مأخوذة من مختبر جامعة أوروك، وقد حصل المؤلف على إذن الشركة باستعمالها.
 
