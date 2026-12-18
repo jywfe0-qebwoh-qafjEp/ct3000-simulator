@@ -1,41 +1,43 @@
-<p align="center"><img src="assets/emblem-small.png" width="110" alt="Emblem"></p>
+<p align="center"><img src="assets/emblem-small.png" width="140" alt="Project emblem"></p>
 
-# CT-3000 Trainer Simulator · محاكي مدرب CT-3000
+# CT-3000 Trainer Simulator · محاكي مدرب الاتصالات CT-3000
 
-3D virtual lab for the CT-3000 communications trainer: ASK, FSK and PSK experiments, in the browser, no installation.
-مختبر افتراضي ثلاثي الأبعاد لمدرب الاتصالات CT-3000 لتجارب ASK و FSK و PSK، يعمل على المتصفح دون تثبيت.
+3D interactive simulator of an analog & digital communication trainer. Students place plug-in modules on ports 1–6, wire them from a single +5 V source, and measure on a two-channel oscilloscope and a spectrum analyzer. Signals are computed sample by sample from the wires the student actually connects.
 
-## What the student does · ماذا يفعل الطالب
-Places modules on ports 1 to 6, wires them from a single +5 V source, and measures on a two-channel oscilloscope and a spectrum analyzer. Signals are computed from the wiring he actually made; sliders control the FSK frequencies, channel noise and carrier phase error.
-يضع القطع في المنافذ 1 إلى 6، ويوصّل الأسلاك من مصدر +5V واحد، ويقيس على أوسلسكوب بقناتين ومحلل طيف. الإشارات تُحسب من التوصيل الفعلي.
+محاكي ثلاثي الأبعاد لمدرب اتصالات تمثيلية ورقمية. يضع الطالب القطع في المنافذ 1–6 ويوصل الأسلاك من مصدر +5V واحد، ثم يقيس بأوسلسكوب بقناتين ومحلل طيف. تُحسب الإشارات من التوصيل الفعلي.
 
-| # | Experiment · التجربة | Demo · العرض التجريبي |
+**Run / التشغيل:** open `index.html` in any modern browser. No install, no server. / افتح الملف في المتصفح.
+
+## Experiments · التجارب
+| # | Experiment | Modules (port) |
 |---|---|---|
-| 01 | ASK/PSK detection · كشف | Full version |
-| 02 | FSK modulation · تعديل | **Included in `demo.html`** |
-| 03 | FSK detection · كشف | Full version |
-| 04 | ASK/PSK modulation · تعديل | Full version |
+| 01 | ASK/PSK demodulation | DGM (2), A/PSKM (5), Demodulator (6) |
+| 02 | FSK modulation | DGM (1), FSKM (2) |
+| 03 | FSK demodulation | DGM (1), FSKM (2), FSKD (6) |
+| 04 | ASK/PSK modulation | DGM (2), A/PSKM (5) |
 
-Download `demo.html` and open it in any browser to try experiment 02.
-نزّل `demo.html` وافتحه في أي متصفح لتجربة التجربة 02.
+## Features · المزايا
+- Photo-based 3D panel, drag modules to their port, banana-plug wires, orbit/zoom.
+- Step checklist, hints, "solve" button, error detection (wrong port, no power, +5 V–GND short, two outputs on one wire).
+- Controls: data bits, RF 50/100/200 kHz, AF 500 Hz/1 kHz, clock, FSK f1/f0, channel noise, carrier phase error, PSK/ASK jumper.
+- Oscilloscope (Volts/Div, Position, Time/Div, trigger, AUTO) and FFT spectrum analyzer.
+- Arabic RTL interface, works on phones.
 
-## Licence and price · الترخيص والسعر
-The full version (all four experiments) is licensed per institution/department.
-النسخة الكاملة بترخيص لكل جامعة أو قسم.
+## Limitations · حدود
+Behavioural models; FSK 1200/2400 Hz, RF 100 kHz and +5 V-only supply are assumptions not yet checked against the real trainer. See [NOTICE.md](NOTICE.md).
 
-| Order · الطلب | Price · السعر |
-|---|---|
-| 1 licence · ترخيص واحد | **100 USD** |
-| 2 licences · ترخيصان | **175 USD** |
+## Roadmap · التطوير
+1. Calibrate against lab measurements. 2. Real photos for A/PSKM and Demodulator and the remaining modules. 3. Save student results (errors, time) for grading. 4. QPSK, QAM, AM, FM, PCM. 5. Add other trainers (contributions welcome).
 
-To order, email 12manmen112@gmail.com. Payment: Mastercard transfer, ZainCash or PayPal. · للطلب راسل 12manmen112@gmail.com. الدفع: تحويل ماستر كارت أو زين كاش أو PayPal.
-
-## Status · الحالة
-Tested by automated runs of all four experiments. Not yet compared with measurements from the physical device (FSK 1200/2400 Hz and RF 100 kHz are assumptions). Unofficial educational model.
-جُرّبت التجارب الأربع آلياً ولم تُقارن بعد بقياسات الجهاز الحقيقي.
+## Run it · التشغيل
+Download `index.html` and open it in any browser. No installation or internet is needed. To host it free, enable GitHub Pages (Settings → Pages → Branch: main) and share the link.
+نزّل `index.html` وافتحه في أي متصفح دون تثبيت أو إنترنت. وللنشر المجاني فعّل GitHub Pages من Settings ثم Pages ثم Branch: main.
 
 ## Author · المؤلف
-Ahmed Ali Mohsen Hassouni Al-Saadi · أحمد علي محسن حسوني الساعدي
-Uruk University, College of Engineering, Electronics and Communications Engineering.
+Ahmed Ali Mohsen Hassouni Al-Saadi — Electronics and Communications Engineering, College of Engineering, Uruk University.
 
-See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
+<p><img src="assets/logo-small.png" width="320" alt="Author logo"></p>
+
+Code: MIT. Logos: all rights reserved. See `LICENSE` and `NOTICE.md`.
+
+Contact · للتواصل: 12manmen112@gmail.com

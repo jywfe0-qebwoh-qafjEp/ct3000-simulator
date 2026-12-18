@@ -438,7 +438,7 @@ function changed(){
 function setTab(t){TAB=t;pick=null;msg='';say('ابدأ بوضع القطع في مواقعها حسب الرسم');
   document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.x===t));
   changed();mods();text();history.replaceState(null,'','#'+t)}
-$('#tabs').onclick=e=>{const t=e.target.dataset.x;if(!t)return;if(t!=='fskm'){say('هذه تجربة في النسخة الكاملة. للحصول عليها تواصل مع المؤلف. · Full version only: contact the author.');return}setTab(t)};
+$('#tabs').onclick=e=>{const t=e.target.dataset.x;if(t)setTab(t)};
 let sq=false;const later=()=>{if(!sq){sq=true;requestAnimationFrame(()=>{sq=false;changed()})}};
 const show=()=>{for(const[i,u]of[['f1',' Hz'],['f0',' Hz'],['nz',' %'],['pe','°']])$('#o-'+i).textContent=$('#'+i).value+u};
 for(const id of['#bits','#div','#rff'])$(id).addEventListener('input',changed);
@@ -495,6 +495,6 @@ function text(){
   
   $('#qa').innerHTML=q.map(([a,b])=>`<details><summary>${a}</summary><p>${b}</p></details>`).join('');
 }
-const h=location.hash.slice(1);setTab('fskm');
+const h=location.hash.slice(1);setTab(TASK[h]?h:'fskm');
 document.fonts?.ready.then(()=>{render();drawScope()});
 </script>
